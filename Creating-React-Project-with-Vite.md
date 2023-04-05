@@ -3,7 +3,6 @@
 > This is being documented here for tutorial purposes.
 >
 
----
 
 To create a React project using Vite and styled-components using a Dockerfile, you can follow these steps:
 
